@@ -9,7 +9,7 @@
     "@fortawesome/free-regular-svg-icons": "^5.11.2",
     "bootstrap": "^4.3.1",
     "express": "^4.17.1",
-    "morgan": "^1.9.1",
+    "morgan": "^1.10.1",
     "react": "^16.10.2",
     "react-bootstrap": "^1.0.0-beta.14",
     "react-dom": "^16.10.2",
